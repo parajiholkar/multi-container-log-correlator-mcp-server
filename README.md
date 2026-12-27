@@ -320,3 +320,16 @@ src/
     └── containerTools.js     # All 7 MCP tool registrations
 ── index.js                  # Entry point wires everything together
 ```
+
+## 🤝 Contributing
+
+Contributions, bug reports, and feature requests are welcome!
+
+- Report bugs or suggest features by opening an [Issue](../../issues).
+- Submit improvements through a [Pull Request](../../pulls).
+
+If you find this project useful, consider giving it a ⭐ on GitHub.
+
+## 📄 License
+
+This project is licensed under the [MIT License](LICENSE).
